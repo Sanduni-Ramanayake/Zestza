@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
 import React, { useEffect, useState } from "react";
-import Link from "next/link"; // ✅ ADDED THIS
+import Link from "next/link"; //
 
 const data = [
   {
@@ -41,7 +41,6 @@ const Slider = () => {
           {data[currentSlide].title}
         </h1>
 
-        {/* ✅ Correctly wrapped with Link */}
         <Link href="/menu">
           <button className="px-8 py-3 rounded-lg bg-amber-900 text-white hover:bg-amber-950 transition-colors font-semibold shadow">
             Order Now

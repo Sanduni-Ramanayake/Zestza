@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { useRouter } from "next/navigation"; // Use this for App Router
+import { useRouter } from "next/navigation";
 
 type Props = {
   price: number;
@@ -13,7 +13,7 @@ const Price = ({ price, id, options }: Props) => {
   const [total, setTotal] = useState(price);
   const [quantity, setQuantity] = useState(1);
   const [selected, setSelected] = useState(0);
-  const router = useRouter(); // Initialize router
+  const router = useRouter();
 
   useEffect(() => {
     setTotal(
@@ -22,8 +22,7 @@ const Price = ({ price, id, options }: Props) => {
   }, [quantity, selected, options, price]);
 
   const handleAddToCart = () => {
-    // In real apps, you'd update cart state here
-    router.push("/cart"); // Navigate to cart page
+    router.push("/cart");
   };
 
   return (
